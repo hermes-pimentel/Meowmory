@@ -1,0 +1,99 @@
+/* Meowmory — tokens. Claro em :root; escuro em [data-theme='dark'].
+   Base: recursos de tema do WinUI 3 (Windows 11) + acento próprio (vermelhão). */
+:root {
+  color-scheme: light;
+
+  --font-ui: 'Segoe UI Variable Text', 'Segoe UI Variable', 'Segoe UI', sans-serif;
+  --font-display: 'Segoe UI Variable Display', 'Segoe UI Variable', 'Segoe UI', sans-serif;
+  --font-mono: 'Cascadia Mono', Consolas, monospace;
+
+  /* Escala do WinUI */
+  --t-caption: 400 12px/16px var(--font-ui);
+  --t-body: 400 14px/20px var(--font-ui);
+  --t-body-strong: 600 14px/20px var(--font-ui);
+  --t-subtitle: 600 20px/28px var(--font-display);
+  --t-title: 600 28px/36px var(--font-display);
+  --t-mono: 400 13px/20px var(--font-mono);
+
+  --r-control: 4px;
+  --r-tile: 6px;
+  --r-layer: 8px;
+
+  --ease: cubic-bezier(0.1, 0.9, 0.2, 1);
+  --dur-fast: 120ms;
+  --dur: 160ms;
+
+  /* Fundos sem material (navegador, Windows antigo, transparência desligada) */
+  --base: #f3f3f3;
+  --base-panel: #f9f9f9;
+
+  --ink-1: rgb(0 0 0 / 0.9);
+  --ink-2: rgb(0 0 0 / 0.64);
+  --ink-3: rgb(0 0 0 / 0.56);
+
+  --layer: rgb(255 255 255 / 0.5);
+  --card: rgb(255 255 255 / 0.7);
+  --fill-hover: rgb(0 0 0 / 0.037);
+  --fill-press: rgb(0 0 0 / 0.024);
+  --fill-selected: rgb(0 0 0 / 0.058);
+  --tile: rgb(0 0 0 / 0.045);
+
+  --control: rgb(255 255 255 / 0.7);
+  --control-hover: rgb(249 249 249 / 0.5);
+  --control-solid: #ffffff;
+  --stroke: rgb(0 0 0 / 0.078);
+  --stroke-control: rgb(0 0 0 / 0.06);
+  --stroke-control-bottom: rgb(0 0 0 / 0.16);
+
+  --accent: #bc3d17;
+  --accent-hover: #ab3511;
+  --accent-press: #9a2d0a;
+  --on-accent: #ffffff;
+  --accent-tint: rgb(188 61 23 / 0.1);
+
+  --kind-text: var(--ink-2);
+  --kind-link: #2266a4;
+  --kind-code: #8a5f18;
+  --kind-image: #2a7449;
+
+  --focus: rgb(0 0 0 / 0.9);
+  --scrollbar: rgb(0 0 0 / 0.28);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --base: #202020;
+  --base-panel: #2b2b2b;
+
+  --ink-1: #ffffff;
+  --ink-2: rgb(255 255 255 / 0.78);
+  --ink-3: rgb(255 255 255 / 0.56);
+
+  --layer: rgb(58 58 58 / 0.3);
+  --card: rgb(255 255 255 / 0.05);
+  --fill-hover: rgb(255 255 255 / 0.06);
+  --fill-press: rgb(255 255 255 / 0.04);
+  --fill-selected: rgb(255 255 255 / 0.083);
+  --tile: rgb(255 255 255 / 0.06);
+
+  --control: rgb(255 255 255 / 0.06);
+  --control-hover: rgb(255 255 255 / 0.083);
+  --control-solid: #1f1f1f;
+  --stroke: rgb(255 255 255 / 0.083);
+  --stroke-control: rgb(255 255 255 / 0.07);
+  --stroke-control-bottom: rgb(255 255 255 / 0.09);
+
+  --accent: #f48a64;
+  --accent-hover: #fd9976;
+  --accent-press: #e2805e;
+  --on-accent: #1b1b1b;
+  --accent-tint: rgb(244 138 100 / 0.16);
+
+  --kind-link: #85bcf5;
+  --kind-code: #eabc6e;
+  --kind-image: #88d1a2;
+
+  --focus: #ffffff;
+  --scrollbar: rgb(255 255 255 / 0.3);
+}

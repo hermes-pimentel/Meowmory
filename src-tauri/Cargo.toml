@@ -1,0 +1,51 @@
+[package]
+name = "meowmory"
+version = "1.0.0"
+description = "Meowmory: clipboard history"
+edition = "2024"
+rust-version = "1.90"
+publish = false
+
+[lib]
+name = "meowmory_lib"
+path = "src/lib.rs"
+
+[[bin]]
+name = "meowmory"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2.13", features = ["tray-icon", "image-png", "protocol-asset"] }
+tauri-plugin-global-shortcut = "2.4"
+tauri-plugin-single-instance = "2.5"
+tauri-plugin-autostart = "2.7"
+tauri-plugin-opener = "2.7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4.41", features = ["serde"] }
+arboard = "3.7"
+clipboard-win = { version = "5.5", features = ["std", "monitor"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+blake3 = "1.8"
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_Graphics_Dwm"] }
+windows-version = "0.1"
+
+[dev-dependencies]
+tempfile = "3"
+
+[features]
+# O `cargo tauri build` liga este recurso para embutir a interface no executável.
+custom-protocol = ["tauri/custom-protocol"]
+
+# PNG de tela cheia em debug sem otimização leva segundos; deixa as dependências otimizadas.
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

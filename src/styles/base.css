@@ -1,0 +1,99 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+/* Com Mica/acrílico o fundo é do Windows; sem material, a cor-base. */
+html {
+  background: transparent;
+}
+/* Véu da cor-base sob o material: o texto fica legível mesmo se o Windows errar o tom do acrílico. */
+html[data-material='acrylic'] {
+  background: color-mix(in srgb, var(--base-panel) 72%, transparent);
+}
+html[data-material='mica'] {
+  background: color-mix(in srgb, var(--base) 35%, transparent);
+}
+html[data-material='solid'] {
+  background: var(--base);
+}
+html[data-material='solid'][data-view='panel'] {
+  background: var(--base-panel);
+}
+
+body {
+  font: var(--t-body);
+  color: var(--ink-1);
+  overflow: hidden;
+  user-select: none;
+  cursor: default;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  height: 100%;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  text-align: inherit;
+  cursor: default;
+}
+
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+  border-radius: var(--r-control);
+}
+
+::selection {
+  background: var(--accent-tint);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar) transparent;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.selectable {
+  user-select: text;
+  cursor: text;
+}
+
+svg {
+  fill: currentColor;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 1ms !important;
+    animation-duration: 1ms !important;
+  }
+}

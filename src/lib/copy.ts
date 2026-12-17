@@ -20,7 +20,7 @@ const hotkeys = {
 const en = {
   appName: 'Meowmory',
   kinds: { text: 'Text', link: 'Link', code: 'Code', image: 'Image' },
-  nav: { all: 'All', text: 'Text', link: 'Links', code: 'Code', image: 'Images', settings: 'Settings' },
+  nav: { all: 'All', text: 'Text', link: 'Links', code: 'Code', image: 'Images', settings: 'Settings', about: 'About' },
   lang: codeLangs,
   panel: {
     empty: 'Nothing copied yet.',
@@ -90,6 +90,7 @@ const en = {
     version: (v: string) => `Meowmory ${v}`,
   },
   hotkeys,
+  about: 'God Bless you!',
   time: {
     now: 'now',
     minutesAgo: (n: number) => `${n} min ago`,
@@ -113,7 +114,7 @@ export type Strings = typeof en;
 const pt: Strings = {
   appName: 'Meowmory',
   kinds: { text: 'Texto', link: 'Link', code: 'Código', image: 'Imagem' },
-  nav: { all: 'Tudo', text: 'Texto', link: 'Links', code: 'Código', image: 'Imagens', settings: 'Ajustes' },
+  nav: { all: 'Tudo', text: 'Texto', link: 'Links', code: 'Código', image: 'Imagens', settings: 'Ajustes', about: 'Sobre' },
   lang: codeLangs,
   panel: {
     empty: 'Nada copiado ainda.',
@@ -183,6 +184,7 @@ const pt: Strings = {
     version: (v: string) => `Meowmory ${v}`,
   },
   hotkeys,
+  about: 'God Bless you!',
   time: {
     now: 'agora',
     minutesAgo: (n: number) => `há ${n} min`,

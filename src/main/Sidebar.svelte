@@ -33,6 +33,10 @@
     <span class="icon">{@html icons.settings}</span>
     <span class="label">{t.nav.settings}</span>
   </button>
+  <button type="button" class="item" aria-current={section === 'about'} onclick={() => onselect('about')}>
+    <span class="icon"><Mark size={16} /></span>
+    <span class="label">{t.nav.about}</span>
+  </button>
   <div class="status">
     <span class="dot state" class:paused></span>
     <span class="label">{paused ? t.status.paused : t.status.capturing}</span>

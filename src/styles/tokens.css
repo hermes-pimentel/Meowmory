@@ -1,5 +1,5 @@
 /* Meowmory — tokens. Claro em :root; escuro em [data-theme='dark'].
-   Base: recursos de tema do WinUI 3 (Windows 11) + acento próprio (vermelhão). */
+   Base: recursos de tema do WinUI 3 (Windows 11) + acento próprio (verde-azulado). */
 :root {
   color-scheme: light;
 
@@ -45,11 +45,11 @@
   --stroke-control: rgb(0 0 0 / 0.06);
   --stroke-control-bottom: rgb(0 0 0 / 0.16);
 
-  --accent: #bc3d17;
-  --accent-hover: #ab3511;
-  --accent-press: #9a2d0a;
+  --accent: #007373;
+  --accent-hover: #006c6c;
+  --accent-press: #006161;
   --on-accent: #ffffff;
-  --accent-tint: rgb(188 61 23 / 0.1);
+  --accent-tint: rgb(0 115 115 / 0.1);
 
   --kind-text: var(--ink-2);
   --kind-link: #2266a4;
@@ -84,11 +84,11 @@
   --stroke-control: rgb(255 255 255 / 0.07);
   --stroke-control-bottom: rgb(255 255 255 / 0.09);
 
-  --accent: #f48a64;
-  --accent-hover: #fd9976;
-  --accent-press: #e2805e;
+  --accent: #5ecbcb;
+  --accent-hover: #6cd9d8;
+  --accent-press: #50b7b7;
   --on-accent: #1b1b1b;
-  --accent-tint: rgb(244 138 100 / 0.16);
+  --accent-tint: rgb(94 203 203 / 0.16);
 
   --kind-link: #85bcf5;
   --kind-code: #eabc6e;

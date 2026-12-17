@@ -1,6 +1,6 @@
 [package]
 name = "meowmory"
-version = "1.0.0"
+version = "1.0.1"
 description = "Meowmory: clipboard history"
 edition = "2024"
 rust-version = "1.90"

@@ -3,6 +3,7 @@
   import { api } from '../lib/api';
   import { moveSelection } from '../lib/keys';
   import type { ClipView, Counts, SettingsView } from '../lib/types';
+  import About from './About.svelte';
   import Detail from './Detail.svelte';
   import HistoryList from './HistoryList.svelte';
   import type { Section } from './section';
@@ -30,7 +31,7 @@
 
   /** reset: 1ª página; more: próxima página; refresh: recarrega o que já está na tela. */
   async function load(mode: 'reset' | 'more' | 'refresh') {
-    if (section === 'settings' || (mode === 'more' && busy)) return;
+    if (section === 'settings' || section === 'about' || (mode === 'more' && busy)) return;
     busy = true;
     try {
       const page = await api.listHistory({
@@ -83,7 +84,7 @@
   }
 
   function onkeydown(e: KeyboardEvent) {
-    if (section === 'settings') return;
+    if (section === 'settings' || section === 'about') return;
     const typing = document.activeElement === search;
     if ((e.ctrlKey && e.key.toLowerCase() === 'f') || (e.key === '/' && !typing)) {
       e.preventDefault();
@@ -129,7 +130,9 @@
 
 <div class="app">
   <Sidebar {section} {counts} paused={settings?.settings.paused ?? false} onselect={(s) => (section = s)} />
-  {#if section === 'settings'}
+  {#if section === 'about'}
+    <main class="work single"><About /></main>
+  {:else if section === 'settings'}
     <main class="work single">
       {#if settings}
         <Settings view={settings} onchange={(v) => (settings = v)} />
